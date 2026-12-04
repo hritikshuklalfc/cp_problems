@@ -1,0 +1,46 @@
+{
+  "Competitive Programming Boilerplate": {
+    "prefix": "cpp",
+    "scope": "cpp",
+    "body": [
+      "#include <bits/stdc++.h>",
+      "using namespace std;",
+
+      "",
+      "int main() {",
+      "",
+      "    ios::sync_with_stdio(false);",
+      "    cin.tie(nullptr);",
+      "",
+      "    return 0;",
+      "}",
+    ],
+    "description": "C++ competitive programming boilerplate",
+  },
+  "Competitive Programming Boilerplate Array": {
+    "prefix": "arr",
+    "scope": "cpp",
+    "body": [
+      "#include <bits/stdc++.h>",
+      "using namespace std;",
+
+      "",
+      "int main() {",
+      "",
+      "    ios::sync_with_stdio(false);",
+      "    cin.tie(nullptr);",
+      "",
+      "    int n;",
+      "    cin>>n;",
+      "",
+      "    int arr[n];",
+      "    for(int i=0; i<n; i++){",
+      "       cin>>arr[i];",
+      "    }",
+      "",
+      "    return 0;",
+      "}",
+    ],
+    "description": "C++ competitive programming boilerplate for arrays",
+  },
+}
